@@ -1,7 +1,4 @@
-v1.2.1:
-• New: adjustable font size, because eyes differ, who knew
-• Fixed: Uninstall now actually uninstalls, instead of doing nothing
-• Fixed: 16 KB memory pages, so newer phones stop refusing us
-• Fixed: search occasionally reverting to every app, as if nothing had been typed
-• Removed: icon pack, bedtime, gestures, badges, accent color — settings doing precisely nothing
-• Under the hood: less memory used, tidier edges, quiet competence nobody will notice
+v1.2.3:
+• Fixed: apps disabled until first use no longer vanish from the drawer
+• Fixed: apps with a blank label now get a real name and show up in search
+• Under the hood: de-duplicated app entries, tidier PackageManager queries
