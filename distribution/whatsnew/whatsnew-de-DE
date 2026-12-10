@@ -1,4 +1,4 @@
-v1.2.2:
+v1.2.3:
 • Behoben: bis zur ersten Nutzung deaktivierte Apps verschwinden nicht mehr
 • Behoben: Apps mit leerem Namen bekommen einen echten Namen und tauchen in der Suche auf
 • Unter der Haube: doppelte App-Einträge entfernt, PackageManager-Abfragen aufgeräumt

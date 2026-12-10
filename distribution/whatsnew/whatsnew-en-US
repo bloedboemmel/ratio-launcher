@@ -1,4 +1,4 @@
-v1.2.2:
+v1.2.3:
 • Fixed: apps disabled until first use no longer vanish from the drawer
 • Fixed: apps with a blank label now get a real name and show up in search
 • Under the hood: de-duplicated app entries, tidier PackageManager queries
