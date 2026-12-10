@@ -208,16 +208,22 @@ class TilesFragment : Fragment() {
         val customCategories = context.getSharedPreferences("ratio_app_categories", Context.MODE_PRIVATE)
         val ownPackageName = context.packageName
 
-        return pm.queryIntentActivities(intent, 0)
+        return pm.queryIntentActivities(intent, PackageManager.MATCH_DISABLED_UNTIL_USED_COMPONENTS)
             .asSequence()
+            .distinctBy { it.activityInfo.packageName }
             .filter { it.activityInfo.packageName != ownPackageName }
             .filter { !hiddenPackages.contains(it.activityInfo.packageName) }
             .map { resolveInfo ->
                 val appInfo = resolveInfo.activityInfo.applicationInfo
                 val pkg = resolveInfo.activityInfo.packageName
                 val customCategory = customCategories.getString(pkg, null)
+                val name = resolveInfo.loadLabel(pm).toString().trim().ifBlank {
+                    appInfo.loadLabel(pm).toString().trim().ifBlank {
+                        pkg.substringAfterLast('.').replaceFirstChar { it.uppercase() }
+                    }
+                }
                 AppInfo(
-                    name = resolveInfo.loadLabel(pm).toString(),
+                    name = name,
                     packageName = pkg,
                     icon = resolveInfo.loadIcon(pm),
                     category = customCategory ?: categorizeApp(appInfo, pm),
