@@ -1,7 +1,4 @@
-v1.2.1:
-• Neu: Schriftgröße einstellbar, weil Augen sich unterschiedlich verhalten
-• Behoben: Deinstallieren funktioniert wieder, statt nichts zu tun
-• Behoben: 16-KB-Speicherseiten, damit Geräte uns nicht mehr abweisen
-• Behoben: Suche zeigte gelegentlich alle Apps, als wäre nichts eingegeben
-• Entfernt: Icon-Pack, Schlafmodus, Gesten, Badges, Akzentfarbe — wirkungslose Einstellungen
-• Unter der Haube: weniger Speicherverbrauch, saubereres Layout, stille Kompetenz
+v1.2.2:
+• Behoben: bis zur ersten Nutzung deaktivierte Apps verschwinden nicht mehr
+• Behoben: Apps mit leerem Namen bekommen einen echten Namen und tauchen in der Suche auf
+• Unter der Haube: doppelte App-Einträge entfernt, PackageManager-Abfragen aufgeräumt
